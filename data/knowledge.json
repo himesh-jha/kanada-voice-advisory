@@ -1,0 +1,163 @@
+{
+  "intent_order": ["helpline", "scheme", "weather", "price", "fertilizer", "sowing", "water", "pest", "greeting"],
+  "intents": {
+    "helpline": ["ಸಹಾಯವಾಣಿ", "ಕಿಸಾನ್ ಕಾಲ್", "helpline", "call centre", "call center"],
+    "scheme": ["ಯೋಜನೆ", "ಸಬ್ಸಿಡಿ", "ಸಹಾಯಧನ", "ವಿಮೆ", "ಸಾಲ", "ಕಿಸಾನ್", "scheme", "subsidy", "insurance", "loan", "pm-kisan", "pm kisan"],
+    "weather": ["ಹವಾಮಾನ", "ಮಳೆ", "ಬಿಸಿಲು", "ತಾಪಮಾನ", "ಉಷ್ಣಾಂಶ", "weather", "rain", "temperature", "forecast"],
+    "price": ["ಬೆಲೆ", "ಧಾರಣೆ", "ಮಾರುಕಟ್ಟೆ", "ಮಾರಾಟ", "price", "market", "mandi"],
+    "fertilizer": ["ಗೊಬ್ಬರ", "fertilizer", "fertiliser", "manure"],
+    "sowing": ["ಬಿತ್ತನೆ", "ನಾಟಿ", "ಬಿತ್ತು", "sowing", "sow ", "plant"],
+    "water": ["ನೀರು", "ನೀರಾವರಿ", "water", "irrigation"],
+    "pest": ["ರೋಗ", "ಕೀಟ", "ಹುಳು", "ಚುಕ್ಕೆ", "ಎಲೆ", "disease", "pest", "insect", "worm", "leaf"],
+    "greeting": ["ನಮಸ್ಕಾರ", "ಹಲೋ", "hello", "namaste"]
+  },
+  "districts": [
+    {"id": "bengaluru", "kn": "ಬೆಂಗಳೂರು", "en": "Bengaluru", "lat": 12.97, "lon": 77.59},
+    {"id": "mysuru", "kn": "ಮೈಸೂರು", "en": "Mysuru", "lat": 12.30, "lon": 76.64},
+    {"id": "mandya", "kn": "ಮಂಡ್ಯ", "en": "Mandya", "lat": 12.52, "lon": 76.90},
+    {"id": "hassan", "kn": "ಹಾಸನ", "en": "Hassan", "lat": 13.00, "lon": 76.10},
+    {"id": "tumakuru", "kn": "ತುಮಕೂರು", "en": "Tumakuru", "lat": 13.34, "lon": 77.10},
+    {"id": "chikkamagaluru", "kn": "ಚಿಕ್ಕಮಗಳೂರು", "en": "Chikkamagaluru", "lat": 13.32, "lon": 75.77},
+    {"id": "shivamogga", "kn": "ಶಿವಮೊಗ್ಗ", "en": "Shivamogga", "lat": 13.93, "lon": 75.57},
+    {"id": "davanagere", "kn": "ದಾವಣಗೆರೆ", "en": "Davanagere", "lat": 14.47, "lon": 75.92},
+    {"id": "dharwad", "kn": "ಧಾರವಾಡ", "en": "Dharwad", "lat": 15.46, "lon": 75.01},
+    {"id": "belagavi", "kn": "ಬೆಳಗಾವಿ", "en": "Belagavi", "lat": 15.85, "lon": 74.50},
+    {"id": "ballari", "kn": "ಬಳ್ಳಾರಿ", "en": "Ballari", "lat": 15.14, "lon": 76.92},
+    {"id": "raichur", "kn": "ರಾಯಚೂರು", "en": "Raichur", "lat": 16.21, "lon": 77.36},
+    {"id": "vijayapura", "kn": "ವಿಜಯಪುರ", "en": "Vijayapura", "lat": 16.83, "lon": 75.71},
+    {"id": "kalaburagi", "kn": "ಕಲಬುರಗಿ", "en": "Kalaburagi", "lat": 17.33, "lon": 76.83},
+    {"id": "udupi", "kn": "ಉಡುಪಿ", "en": "Udupi", "lat": 13.34, "lon": 74.75}
+  ],
+  "crops": {
+    "ragi": {
+      "keywords": ["ರಾಗಿ", "ragi", "finger millet"],
+      "kn": {
+        "name": "ರಾಗಿ",
+        "sowing": "ಮುಂಗಾರು ಮಳೆ ಬಂದ ನಂತರ, ಸಾಮಾನ್ಯವಾಗಿ ಜೂನ್‌ನಿಂದ ಜುಲೈ ನಡುವೆ ಬಿತ್ತನೆ ಮಾಡಿ. ಒಳ್ಳೆಯ ಬೀಜ ಬಳಸಿ.",
+        "fertilizer": "ಬಿತ್ತನೆಗೆ ಮೊದಲು ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ ಹಾಕಿ. ರಸಗೊಬ್ಬರದ ಪ್ರಮಾಣಕ್ಕೆ ಮಣ್ಣು ಪರೀಕ್ಷೆ ಮಾಡಿಸಿ.",
+        "water": "ರಾಗಿಗೆ ಕಡಿಮೆ ನೀರು ಸಾಕು. ಹೂವು ಮತ್ತು ಕಾಳು ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ಮಳೆ ಇಲ್ಲದಿದ್ದರೆ ನೀರು ಕೊಡಿ.",
+        "pest": "ಎಲೆಗಳ ಮೇಲೆ ಕಂದು ಚುಕ್ಕೆಗಳಿದ್ದರೆ ಅದು ಬೆಂಕಿ ರೋಗ ಇರಬಹುದು. ಕೃಷಿ ಅಧಿಕಾರಿಯ ಸಲಹೆಯಂತೆ ಔಷಧ ಸಿಂಪಡಿಸಿ."
+      },
+      "en": {
+        "name": "Ragi",
+        "sowing": "Sow after the monsoon rains set in, usually between June and July. Use good quality seed.",
+        "fertilizer": "Apply farmyard manure before sowing. Get your soil tested to decide the chemical fertiliser quantity.",
+        "water": "Ragi needs little water. Irrigate at flowering and grain filling if there is no rain.",
+        "pest": "Brown spots on leaves may be blast disease. Spray medicine only as advised by an agriculture officer."
+      }
+    },
+    "paddy": {
+      "keywords": ["ಭತ್ತ", "ಅಕ್ಕಿ", "paddy", "rice"],
+      "kn": {
+        "name": "ಭತ್ತ",
+        "sowing": "ಮುಂಗಾರಿನಲ್ಲಿ ಸಸಿ ಮಡಿ ತಯಾರಿಸಿ, 3 ರಿಂದ 4 ವಾರದ ಸಸಿಗಳನ್ನು ನಾಟಿ ಮಾಡಿ.",
+        "fertilizer": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರದ ಜೊತೆ ಸಾರಜನಕ ಗೊಬ್ಬರವನ್ನು ಹಲವು ಹಂತಗಳಲ್ಲಿ ಕೊಡಿ. ಪ್ರಮಾಣಕ್ಕೆ ಮಣ್ಣು ಪರೀಕ್ಷೆ ನೋಡಿ.",
+        "water": "ನಾಟಿಯ ನಂತರ ಹೊಲದಲ್ಲಿ ಸ್ವಲ್ಪ ನೀರು ನಿಲ್ಲಿಸಿ. ಕಟಾವಿಗೆ ಮೊದಲು ನೀರು ಬಿಡಿಸಿ.",
+        "pest": "ಬೆಂಕಿ ರೋಗ ಮತ್ತು ಕಂದು ಜಿಗಿಹುಳುವಿನ ಬಗ್ಗೆ ಎಚ್ಚರ ವಹಿಸಿ. ಬುಡದಲ್ಲಿ ಹುಳುಗಳು ಕಂಡರೆ ಕೃಷಿ ಅಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "en": {
+        "name": "Paddy",
+        "sowing": "Prepare a nursery in the monsoon and transplant seedlings that are 3 to 4 weeks old.",
+        "fertilizer": "Apply farmyard manure and give nitrogen fertiliser in several splits. Follow your soil test for quantities.",
+        "water": "Keep a thin layer of water in the field after transplanting. Drain the field before harvest.",
+        "pest": "Watch for blast disease and brown planthopper. If you see insects at the base of plants, contact an agriculture officer."
+      }
+    },
+    "maize": {
+      "keywords": ["ಮೆಕ್ಕೆಜೋಳ", "ಮೆಕ್ಕೆ ಜೋಳ", "maize", "corn"],
+      "kn": {
+        "name": "ಮೆಕ್ಕೆಜೋಳ",
+        "sowing": "ಮುಂಗಾರಿನಲ್ಲಿ ಮಳೆ ಬಂದ ನಂತರ ಬಿತ್ತನೆ ಮಾಡಿ. ಸಾಲುಗಳ ನಡುವೆ ಸಾಕಷ್ಟು ಅಂತರ ಬಿಡಿ.",
+        "fertilizer": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರದ ಜೊತೆ ಸಾರಜನಕವನ್ನು ಎರಡು ಅಥವಾ ಮೂರು ಬಾರಿ ಕೊಡಿ.",
+        "water": "ಹೂವು ಬಿಡುವ ಮತ್ತು ತೆನೆ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ನೀರಿನ ಕೊರತೆ ಆಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ.",
+        "pest": "ಸೈನಿಕ ಹುಳು ಎಲೆಗಳನ್ನು ತಿನ್ನುತ್ತದೆ. ಎಲೆಯ ಸುರುಳಿಯಲ್ಲಿ ಹುಳು ಅಥವಾ ಹಿಕ್ಕೆ ಕಂಡರೆ ಬೇಗ ಕ್ರಮ ಕೈಗೊಳ್ಳಿ. ಆರಂಭದಲ್ಲಿ ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಣೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+      },
+      "en": {
+        "name": "Maize",
+        "sowing": "Sow after the monsoon rains begin. Leave enough space between rows.",
+        "fertilizer": "Apply farmyard manure and give nitrogen in two or three splits.",
+        "water": "Make sure the crop does not face water shortage at flowering and cob formation.",
+        "pest": "Fall armyworm eats the leaves. If you see worms or droppings in the leaf whorl, act early. Neem oil spray helps at the start."
+      }
+    },
+    "tomato": {
+      "keywords": ["ಟೊಮೆಟೊ", "ಟೊಮ್ಯಾಟೊ", "ಟೊಮ್ಯಾಟೋ", "ಟೊಮೇಟೊ", "tomato"],
+      "kn": {
+        "name": "ಟೊಮೆಟೊ",
+        "sowing": "ಮೊದಲು ನರ್ಸರಿಯಲ್ಲಿ ಸಸಿ ಬೆಳೆಸಿ, ಸುಮಾರು 4 ವಾರಗಳ ನಂತರ ಹೊಲಕ್ಕೆ ನಾಟಿ ಮಾಡಿ.",
+        "fertilizer": "ಚೆನ್ನಾಗಿ ಕೊಳೆತ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ ಹಾಕಿ. ರಸಗೊಬ್ಬರವನ್ನು ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ಪ್ರಕಾರ ಕೊಡಿ.",
+        "water": "ಮಣ್ಣು ಯಾವಾಗಲೂ ಸ್ವಲ್ಪ ತೇವವಾಗಿರಲಿ. ಹನಿ ನೀರಾವರಿ ಉತ್ತಮ. ಒಮ್ಮೆಗೇ ಹೆಚ್ಚು ನೀರು ಕೊಡಬೇಡಿ.",
+        "pest": "ಎಲೆ ಮುದುರುವುದು ಬಿಳಿ ನೊಣದಿಂದ ಹರಡುವ ರೋಗದ ಲಕ್ಷಣ. ಹಳದಿ ಅಂಟು ಬಲೆ ಬಳಸಿ ಮತ್ತು ರೋಗ ಬಂದ ಗಿಡಗಳನ್ನು ತೆಗೆದುಹಾಕಿ."
+      },
+      "en": {
+        "name": "Tomato",
+        "sowing": "Raise seedlings in a nursery first, then transplant to the field after about 4 weeks.",
+        "fertilizer": "Apply well-decomposed farmyard manure. Give chemical fertiliser as per your soil test.",
+        "water": "Keep the soil slightly moist all the time. Drip irrigation is best. Avoid giving a lot of water at once.",
+        "pest": "Curling leaves are a sign of a whitefly-spread virus. Use yellow sticky traps and remove infected plants."
+      }
+    },
+    "sugarcane": {
+      "keywords": ["ಕಬ್ಬು", "sugarcane", "sugar cane"],
+      "kn": {
+        "name": "ಕಬ್ಬು",
+        "sowing": "ರೋಗರಹಿತ ಬೀಜ ಕಬ್ಬಿನ ತುಂಡುಗಳನ್ನು ಬಳಸಿ ನಾಟಿ ಮಾಡಿ.",
+        "fertilizer": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ ಹಾಗೂ ಮಣ್ಣು ಪರೀಕ್ಷೆ ಆಧಾರಿತ ರಸಗೊಬ್ಬರ ಕೊಡಿ.",
+        "water": "ಕಬ್ಬಿಗೆ ಹೆಚ್ಚು ನೀರು ಬೇಕು. ಬೆಳವಣಿಗೆಯ ಹಂತದಲ್ಲಿ ನಿಯಮಿತವಾಗಿ ನೀರು ಹಾಯಿಸಿ.",
+        "pest": "ಕಾಂಡ ಕೊರಕ ಹುಳು ಕಬ್ಬಿನ ಕಾಂಡವನ್ನು ಕೊರೆಯುತ್ತದೆ. ಒಣಗಿದ ಮೊಳಕೆ ಕಂಡರೆ ಕೃಷಿ ಅಧಿಕಾರಿಗೆ ತಿಳಿಸಿ."
+      },
+      "en": {
+        "name": "Sugarcane",
+        "sowing": "Plant using disease-free seed cane pieces.",
+        "fertilizer": "Apply farmyard manure and chemical fertiliser based on a soil test.",
+        "water": "Sugarcane needs a lot of water. Irrigate regularly during the growth stage.",
+        "pest": "Stem borer bores into the cane. If you see dried shoots, inform an agriculture officer."
+      }
+    },
+    "tur": {
+      "keywords": ["ತೊಗರಿ", "tur", "toor", "pigeon pea", "redgram", "red gram"],
+      "kn": {
+        "name": "ತೊಗರಿ",
+        "sowing": "ಮುಂಗಾರಿನಲ್ಲಿ ಜೂನ್‌ನಿಂದ ಜುಲೈ ನಡುವೆ ಬಿತ್ತನೆ ಮಾಡಿ.",
+        "fertilizer": "ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ ಹಾಕಿ. ತೊಗರಿ ದ್ವಿದಳ ಧಾನ್ಯವಾದ್ದರಿಂದ ಸಾರಜನಕ ಕಡಿಮೆ ಸಾಕು, ರಂಜಕ ಹೆಚ್ಚು ಉಪಯುಕ್ತ.",
+        "water": "ಹೊಲದಲ್ಲಿ ನೀರು ನಿಲ್ಲಬಾರದು. ಹೂವು ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ತೇವಾಂಶ ಇರಲಿ.",
+        "pest": "ಕಾಯಿ ಕೊರಕ ಹುಳು ಕಾಯಿಗಳನ್ನು ತಿನ್ನುತ್ತದೆ. ಹೂವು ಬಿಡುವಾಗ ಹೊಲವನ್ನು ಗಮನಿಸಿ, ಹುಳು ಹೆಚ್ಚಾದರೆ ಅಧಿಕಾರಿಯ ಸಲಹೆ ಪಡೆಯಿರಿ."
+      },
+      "en": {
+        "name": "Tur (pigeon pea)",
+        "sowing": "Sow in the monsoon, between June and July.",
+        "fertilizer": "Apply farmyard manure. Being a pulse, tur needs less nitrogen; phosphorus is more useful.",
+        "water": "Do not let water stand in the field. Keep some moisture at flowering and pod formation.",
+        "pest": "Pod borer eats the pods. Watch the field at flowering and take an officer's advice if worms increase."
+      }
+    }
+  },
+  "market_sample": {
+    "ragi": 3900,
+    "paddy": 2300,
+    "maize": 2200,
+    "tomato": 1800,
+    "sugarcane": 350,
+    "tur": 7500
+  },
+  "schemes": {
+    "kn": "ಪಿಎಂ-ಕಿಸಾನ್: ಅರ್ಹ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ವರ್ಷಕ್ಕೆ 6,000 ರೂಪಾಯಿ ಮೂರು ಕಂತುಗಳಲ್ಲಿ ಸಿಗುತ್ತದೆ. ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆ: ಬೆಳೆ ನಷ್ಟಕ್ಕೆ ವಿಮೆ. ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್: ಕೃಷಿ ಸಾಲ. ಮಣ್ಣು ಆರೋಗ್ಯ ಕಾರ್ಡ್: ಮಣ್ಣು ಪರೀಕ್ಷೆಯ ವರದಿ. ಅರ್ಜಿ ಹಾಕಲು ಹತ್ತಿರದ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರವನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "en": "PM-KISAN gives eligible farmer families Rs 6,000 a year in three instalments. Fasal Bima Yojana gives crop insurance against loss. Kisan Credit Card gives farm loans. Soil Health Card gives your soil test report. Visit your nearest Raitha Samparka Kendra to apply."
+  },
+  "helpline": {
+    "kn": "ಕಿಸಾನ್ ಕಾಲ್ ಸೆಂಟರ್ ಉಚಿತ ಸಹಾಯವಾಣಿ: 1800-180-1551. ನಿಮ್ಮ ಭಾಷೆಯಲ್ಲಿ ಕೃಷಿ ತಜ್ಞರೊಂದಿಗೆ ಮಾತನಾಡಬಹುದು.",
+    "en": "Kisan Call Centre toll-free helpline: 1800-180-1551. You can speak to farm experts in your language."
+  },
+  "greeting": {
+    "kn": "ನಮಸ್ಕಾರ! ನಾನು ನಿಮ್ಮ ಕೃಷಿ ಸಹಾಯಕ. ಹವಾಮಾನ, ಬೆಳೆ ಸಲಹೆ, ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಅಥವಾ ಸರ್ಕಾರಿ ಯೋಜನೆ ಬಗ್ಗೆ ಕೇಳಿ.",
+    "en": "Namaskara! I am your farming helper. Ask about weather, crop advice, market prices or government schemes."
+  },
+  "unknown": {
+    "kn": "ಕ್ಷಮಿಸಿ, ನನಗೆ ಅರ್ಥವಾಗಲಿಲ್ಲ. ಬೆಳೆಯ ಹೆಸರು ಮತ್ತು ಏನು ತಿಳಿಯಬೇಕೆಂದು ಹೇಳಿ. ಉದಾಹರಣೆಗೆ: ರಾಗಿಗೆ ಗೊಬ್ಬರ ಯಾವುದು?",
+    "en": "Sorry, I did not understand. Tell me the crop name and what you want to know. Example: which fertiliser for ragi?"
+  },
+  "need_crop": {
+    "kn": "ಯಾವ ಬೆಳೆಯ ಬಗ್ಗೆ ತಿಳಿಯಬೇಕು? ರಾಗಿ, ಭತ್ತ, ಮೆಕ್ಕೆಜೋಳ, ಟೊಮೆಟೊ, ಕಬ್ಬು ಅಥವಾ ತೊಗರಿ ಎಂದು ಹೇಳಿ.",
+    "en": "Which crop do you want to know about? Say ragi, paddy, maize, tomato, sugarcane or tur."
+  }
+}
